@@ -11,6 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@channel.io/channel-web-sdk-loader": "^2.0.2",
     "@langchain/google-genai": "^2.1.7",
     "@supabase/supabase-js": "^2.90.1",
     "@upstash/ratelimit": "^2.0.8",
